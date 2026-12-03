@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jessepaints.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://jessepaints.com/art/swallow-leap.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jessepaints.com/art/blue-dress.webp</image:loc></image:image>
+    <image:image><image:loc>https://jessepaints.com/art/goldfish-framed.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jessepaints.com/art/goldfish-study.webp</image:loc></image:image>
+    <image:image><image:loc>https://jessepaints.com/art/swallow-drawing.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jessepaints.com/art/wave-framed.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jessepaints.com/art/wave-study.webp</image:loc></image:image>
+    <image:image><image:loc>https://jessepaints.com/art/egg-keeper.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jessepaints.com/art/portrait.jpg</image:loc></image:image>
+  </url>
+</urlset>
