@@ -2,16 +2,15 @@
 
 A one page static site, served by GitHub Pages from the `main` branch at https://jessepaints.com.
 
-- `index.html` holds the words and the gallery.
-- `styles.css` holds the look.
+- `index.html` holds the words, the look and the gallery.
+- `art/` holds the paintings, the studies and the portrait.
 - `CNAME` tells GitHub Pages the custom domain. Leave it in place.
 
-## Hang a real painting
+## Add a painting
 
-1. Put the photo in an `images/` folder.
-2. In `index.html`, swap a tile's `<div class="piece p1"></div>` for
-   `<img src="images/your-file.jpg" alt="Describe the painting">`.
-3. Fill in the title and the medium or size in the caption under it.
+1. Put the photo in `art/`.
+2. In `index.html`, copy one `<figure>` in the gallery and point its `src` and `data-full` at the new file.
+3. Write the `alt` text and the caption.
 4. Commit and push. The site updates in about a minute.
 
 ## DNS
