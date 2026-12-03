@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jesse Paints</title>
+<meta name="description" content="Jesse Paints. Original paintings, studio notes and commissions.">
+<meta property="og:title" content="Jesse Paints">
+<meta property="og:description" content="Original paintings, studio notes and commissions.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jessepaints.com/">
+<link rel="canonical" href="https://jessepaints.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="#home" aria-label="Jesse Paints, home">
+    <span class="dot" aria-hidden="true"></span>Jesse Paints
+  </a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="home">
+
+  <section class="hero">
+    <div class="hero-words">
+      <p class="kicker">Paintings by Jesse</p>
+      <h1>Colour, put down <em>by hand</em>.</h1>
+      <p class="lede">Original paintings from a small studio. New work is being photographed now and will hang here soon.</p>
+      <a class="press" href="#work">See the work</a>
+    </div>
+    <div class="hero-canvas" aria-hidden="true">
+      <div class="easel-piece p-hero"></div>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <h2>Work</h2>
+    <p class="section-note">Photographs of the paintings are on their way. These frames hold their places.</p>
+
+    <!--
+      To hang a real painting: put the photo in /images, then swap a tile's
+      <div class="piece p1"></div> for <img src="images/your-file.jpg" alt="Describe the painting">
+      and fill in the title, medium and size underneath.
+    -->
+    <div class="wall">
+      <figure><div class="piece p1"></div><figcaption><strong>Untitled</strong><span>Coming soon</span></figcaption></figure>
+      <figure><div class="piece p2"></div><figcaption><strong>Untitled</strong><span>Coming soon</span></figcaption></figure>
+      <figure><div class="piece p3"></div><figcaption><strong>Untitled</strong><span>Coming soon</span></figcaption></figure>
+      <figure><div class="piece p4"></div><figcaption><strong>Untitled</strong><span>Coming soon</span></figcaption></figure>
+      <figure><div class="piece p5"></div><figcaption><strong>Untitled</strong><span>Coming soon</span></figcaption></figure>
+      <figure><div class="piece p6"></div><figcaption><strong>Untitled</strong><span>Coming soon</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <div class="about-body">
+      <p>Jesse paints. This page is where the finished pieces, the works in progress and the story behind them will live.</p>
+      <p class="muted">A fuller note from the artist is coming.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Commissions and enquiries will open here shortly.</p>
+  </section>
+
+</main>
+
+<footer>
+  <span>&copy; <span id="year">2026</span> Jesse Paints</span>
+  <a href="#home">Back to top</a>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
